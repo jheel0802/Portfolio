@@ -56,6 +56,30 @@ export const SKILLS: SkillGroup[] = [
 
 export const EXPERIENCES: Experience[] = [
   {
+    role: "Technical Research Assistant",
+    company: "Purdue University",
+    location: "Raleigh, NC",
+    period: "Nov 2026 – Present",
+    technologies: [
+      "React Native", "Kotlin", "Node.js", "MongoDB", "llama.rn", "ONNX", "XGBoost", "Jest"
+    ],
+    points: [
+      { text: "Sped up on-device Qwen2.5-3B chat (llama.rn) from over 96s to 20–30s per reply by moving to Q4_0 ARM kernels and tuning threads (2→4) and batch size (32→256)" },
+      { text: "Added KV-cache prompt warming that preloads the fixed system prompt in the background, saving ~40s per message" },
+      { text: "Built a background ~2 GB model download with an integrity check before loading, so users keep using the app while it runs" },
+      { text: "Personalized replies with RAG over each user's own data (sensing, mood, journals, goals) using MiniLM ONNX embeddings and per-user scoping" },
+      { text: "Built on-phone crisis detection with two alert levels that ignores negations, past tense, third-person mentions and idioms" },
+      { text: "Built weekly on-device XGBoost fine-tuning, adding 20 trees on frozen base models from each user's last 90 days and refitting weekly to prevent drift" },
+      { text: "Wrote the offline training pipeline for base models forecasting 5 daily wellbeing scores and PHQ-4 category, feeding forecast text into the AI's context" },
+      { text: "Kept data separate for accounts sharing one phone by clipping Health Connect and sensing records to each signed-in session" },
+      { text: "Rebuilt passive sensing for location, activity, calls, unlocks and sleep with a native Kotlin store, behind consent gates and permission disclosures" },
+      { text: "Secured the Node.js API with JWT refresh-token rotation, where reusing an old token revokes the session, plus server-side reward logic" },
+      { text: "Built full account deletion that wipes the server account and all on-phone data, and limited sign-up to 18+" },
+      { text: "Wrote 23 Jest test suites covering auth, privacy and the ML pipeline, and removed ~42k lines of dead code" },
+      { text: "Prepared the Google Play release, including redesigned onboarding, privacy screens, store assets, policies and docs" }
+    ]
+  },
+  {
     role: "Research Assistant",
     company: "North Carolina State University",
     location: "Raleigh, NC",
