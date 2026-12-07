@@ -7,7 +7,7 @@ export const CONTACT = {
   github: "https://github.com/jheel0802",
   linkedin: "https://linkedin.com/in/jheel-gala-7496ab1b9",
   location: "North Carolina, USA",
-  resume: "https://drive.google.com/file/d/1WLUrlNd-Ogs5P0BgVyUYnrugJ6aO0gym/view?usp=sharing"
+  resume: "https://drive.google.com/file/d/1UJvd7ZQM95Ytmmlw3qrn5bPX-48UGTf4/view?usp=sharing"
 };
 
 export const SKILLS: SkillGroup[] = [
