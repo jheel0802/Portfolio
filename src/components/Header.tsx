@@ -85,8 +85,8 @@ const Header: React.FC<HeaderProps> = ({ scrolled, handleScrollTo }) => {
         
         <NavLinks>
           {[
-            { label: 'Featured Projects', id: 'featured-projects' },
             { label: 'Experience', id: 'experience' },
+            { label: 'Featured Projects', id: 'featured-projects' },
             { label: 'All Projects', id: 'all-projects' },
             { label: 'Education', id: 'education' },
           ].map(item => (
