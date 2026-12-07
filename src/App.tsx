@@ -84,8 +84,8 @@ const App: React.FC = () => {
       <Header scrolled={scrolled} handleScrollTo={handleScrollTo} />
       <main>
         <Hero handleScrollTo={handleScrollTo} />
-        <FeaturedProjects />
         <Experience />
+        <FeaturedProjects />
         <ResearchPublications />
         <ExploreAllProjects />
         <Skills />
